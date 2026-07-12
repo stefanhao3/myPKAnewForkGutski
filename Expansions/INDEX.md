@@ -4,7 +4,7 @@ The **myPKA Cockpit** ships **preinstalled** with the scaffold (included and fre
 
 | Name | Type | Version | What it does | Source | Installed |
 |---|---|---|---|---|---|
-| myPKA Cockpit | runtime | 1.2.1 | Local navigable, wikilink-aware viewer over your whole myPKA (reads `mypka.db` read-only). Runs on your machine; nothing leaves it. BYO-key, no auto-launch. | myICOR | bundled (v5.0.0) |
+| myPKA Cockpit | runtime | 1.2.1 | Local navigable, wikilink-aware viewer over your whole myPKA (reads `mypka.db` read-only). Runs on your machine; nothing leaves it. BYO-key, no auto-launch. | myICOR | built & ready — full module schema (`--all`), launcher `start-cockpit.sh` generated, not launched |
 
 ---
 

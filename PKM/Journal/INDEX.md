@@ -23,12 +23,13 @@ See [[WS-001-daily-journaling]] for the full Workstream. Short version:
 ## Active files
 
 - `2026/05/` — [[2026-05-04-first-day]] — seeded course sample. The entry referenced in the Dr. Schmidt SSOT demo.
+- `2026/07/` — [[2026-07-12-kassel-road-trip-plan]] — captured travel plan for the 2026-07-13 drive to Kassel; links to [[kassel-road-trip]].
 
 Penn appends or adds entries here as you share journal input.
 
 ## Subfolders by year
 
-- `2026/` (current year, with `05/` pre-created)
+- `2026/` (current year, with `05/` and `07/` present)
 
 ## SSOT inside the Journal
 

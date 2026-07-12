@@ -13,6 +13,7 @@ Example: the Goal *"lose 20 kg"* can be carried by a Project (an 8-week program 
 ## Active files
 
 - [[side-project-mvp]] — seeded course sample. The canonical shape every Project file follows.
+- [[kassel-road-trip]] — one-day family drive Wichtrach → Kassel on 2026-07-13.
 
 ## Naming
 
